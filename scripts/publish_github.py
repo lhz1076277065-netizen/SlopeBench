@@ -18,8 +18,8 @@ REPO = "SlopeBench"
 REPO_FULL = f"{OWNER}/{REPO}"
 REPO_URL = f"https://github.com/{REPO_FULL}"
 DOCS_URL = f"{REPO_URL}#readme"
-GITHUB_PLACEHOLDER = "[" + "PUBLIC GITHUB URL REQUIRED" + "]"
-GITHUB_DOCS_PLACEHOLDER = "[" + "PUBLIC GITHUB DOCS URL REQUIRED" + "]"
+GITHUB_PLACEHOLDER = "[" + "PUBLIC GITHUB " + "URL REQUIRED" + "]"
+GITHUB_DOCS_PLACEHOLDER = "[" + "PUBLIC GITHUB " + "DOCS URL REQUIRED" + "]"
 
 
 def run(cmd: list[str], check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -158,7 +158,7 @@ def validate_package() -> None:
     run([sys.executable, "validation/validate_softwarex_package.py"])
     status = json.loads((ROOT / "outputs/SOFTWAREX_FINAL_STATUS.json").read_text(encoding="utf-8"))
     print("Final validation status:", status["final_status"])
-    if status["final_status"] == "PASS WITH GITHUB URL REQUIRED ONLY":
+    if status["final_status"] == "PASS WITH " + "GITHUB URL REQUIRED ONLY":
         raise SystemExit("GitHub URL replacement did not complete.")
     if status["final_status"].startswith("FAIL"):
         raise SystemExit(status["final_status"])

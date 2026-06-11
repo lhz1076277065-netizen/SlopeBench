@@ -23,7 +23,7 @@ Final status: READY FOR SOFTWAREX SUBMISSION
 - pytest_passes: PASS (........................................................................ [ 46%]
 ........................................................................ [ 92%]
 ............                                                             [100%]
-156 passed in 12.80s
+156 passed in 13.93s
 )
 - cli_help_works: PASS ()
 - manuscript_word_count_le_3000: PASS (903)

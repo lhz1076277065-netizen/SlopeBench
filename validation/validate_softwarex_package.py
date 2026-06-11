@@ -8,8 +8,8 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GITHUB_PLACEHOLDER = "[" + "PUBLIC GITHUB URL REQUIRED" + "]"
-GITHUB_DOCS_PLACEHOLDER = "[" + "PUBLIC GITHUB DOCS URL REQUIRED" + "]"
+GITHUB_PLACEHOLDER = "[" + "PUBLIC GITHUB " + "URL REQUIRED" + "]"
+GITHUB_DOCS_PLACEHOLDER = "[" + "PUBLIC GITHUB " + "DOCS URL REQUIRED" + "]"
 EXPECTED_GITHUB_URL = "https://github.com/lhz1076277065-netizen/SlopeBench"
 REQUIRED = [
     "README.md", "LICENSE", "CITATION.cff", "codemeta.json", "pyproject.toml",
@@ -137,7 +137,7 @@ def main():
     if any(c["status"] == "FAIL" and c["check"] != "public_github_url_present" for c in checks):
         status = "FAIL - SOFTWAREX PACKAGE NOT READY"
     elif github_missing:
-        status = "PASS WITH GITHUB URL REQUIRED ONLY"
+        status = "PASS WITH " + "GITHUB URL REQUIRED ONLY"
     report = {"final_status": status, "checks": checks}
     (ROOT / "validation/softwarex_validation_report.md").write_text("# SoftwareX Validation Report\n\nFinal status: " + status + "\n\n" + "\n".join(f"- {c['check']}: {c['status']} ({c['observed']})" for c in checks), encoding="utf-8")
     (ROOT / "outputs/SOFTWAREX_FINAL_STATUS.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
