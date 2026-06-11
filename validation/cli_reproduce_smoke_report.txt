@@ -1,0 +1,10 @@
+﻿validated sample data
+{'solver_label_rows': 24, 'candidates': 8, 'counted': 6, 'rejected': 2, 'attempted': 6, 'feature_complete': 4, 'feature_complete_records': 5, 'fs1_matches': 3, 'fs12_matches': 4}
+benchmark recovery summary written
+{'feature_complete_records': 5, 'fs1_matches': 3, 'fs12_matches': 4}
+physical consistency summary written
+{'q': 0.08872500000000003, 'coverage': 0.9444444444444444, 'false_safe_fs1': 0.0, 'false_safe_fs12': 0.0, 'rows': 18}
+Dataset should not be treated as validation evidence unless schema and label provenance are complete.
+report generated
+sample reproduction complete
+

@@ -1,0 +1,28 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "SlopeBench",
+  "version": "1.0.0",
+  "description": "Open-source Python package for reproducible slope-stability surrogate benchmarking, benchmark recovery, physical-consistency checks, conformal false-safe diagnostics, and report generation.",
+  "codeRepository": "https://github.com/lhz1076277065-netizen/SlopeBench",
+  "issueTracker": "https://github.com/lhz1076277065-netizen/SlopeBench/issues",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.10+",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Hongzhi",
+      "familyName": "Lu",
+      "email": "lhz1076277065@gmail.com"
+    }
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.20516102",
+  "keywords": [
+    "slope stability",
+    "benchmarking",
+    "surrogate modeling",
+    "conformal prediction",
+    "reproducibility"
+  ]
+}

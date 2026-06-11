@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+validation/pytest_tmp/
+validation/render_manuscript/
+outputs/smoke/
+outputs/SOFTWAREX_SUBMISSION_PACKAGE.zip

@@ -1,0 +1,17 @@
+{
+  "required_solver_columns": [
+    "case_id",
+    "H",
+    "beta_deg",
+    "gamma",
+    "c",
+    "phi_deg",
+    "ru",
+    "q",
+    "water_table_ratio",
+    "kh",
+    "FS",
+    "solver",
+    "status"
+  ]
+}

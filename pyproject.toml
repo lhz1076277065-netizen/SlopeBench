@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slopebench"
+version = "1.0.0"
+description = "Open-source software for reproducible slope-stability surrogate benchmarking and false-safe diagnostics."
+authors = [{name = "Hongzhi Lu", email = "lhz1076277065@gmail.com"}]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "jsonschema",
+  "python-docx"
+]
+keywords = ["software", "slope stability", "benchmarking", "surrogate modeling", "conformal prediction", "reproducibility", "geotechnical"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering"
+]
+
+[project.optional-dependencies]
+advanced-models = ["xgboost", "lightgbm", "catboost"]
+reports = ["openpyxl", "python-docx"]
+test = ["pytest"]
+
+[project.scripts]
+slopebench = "slopebench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

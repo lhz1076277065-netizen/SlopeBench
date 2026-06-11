@@ -1,0 +1,9 @@
+case_id,source,published_fs,local_solver_fs,status,rejection_reason,local_attempted,feature_complete
+B001,XSLOPE,1.281,1.2813,counted,,True,True
+B002,XSLOPE,0.986,1.1373,counted,tension crack not in schema,True,False
+B003,pyBIMstab,2.0258,2.0284,counted,,True,True
+B004,pyBIMstab,1.831,1.8243,counted,,True,True
+B005,ACADS,1.0,0.9988,counted,,True,True
+B006,Public PDF,,,rejected,geometry incomplete,False,False
+B007,Public PDF,,,rejected,missing material properties,False,False
+B008,pySlope docs,1.214,1.2148,counted,multi-layer not in simple feature schema,True,False

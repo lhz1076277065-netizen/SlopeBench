@@ -1,0 +1,8 @@
+field,description
+case_id,Unique case identifier
+H,Slope height
+beta_deg,Slope angle in degrees
+gamma,Unit weight
+c,Cohesion
+phi_deg,Friction angle
+FS,Factor of safety label

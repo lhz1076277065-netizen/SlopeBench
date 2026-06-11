@@ -1,0 +1,166 @@
+{
+  "final_status": "READY FOR SOFTWAREX SUBMISSION",
+  "checks": [
+    {
+      "check": "exists_README.md",
+      "status": "PASS",
+      "observed": "README.md"
+    },
+    {
+      "check": "exists_LICENSE",
+      "status": "PASS",
+      "observed": "LICENSE"
+    },
+    {
+      "check": "exists_CITATION.cff",
+      "status": "PASS",
+      "observed": "CITATION.cff"
+    },
+    {
+      "check": "exists_codemeta.json",
+      "status": "PASS",
+      "observed": "codemeta.json"
+    },
+    {
+      "check": "exists_pyproject.toml",
+      "status": "PASS",
+      "observed": "pyproject.toml"
+    },
+    {
+      "check": "exists_requirements.txt",
+      "status": "PASS",
+      "observed": "requirements.txt"
+    },
+    {
+      "check": "exists_environment.yml",
+      "status": "PASS",
+      "observed": "environment.yml"
+    },
+    {
+      "check": "exists_src/slopebench",
+      "status": "PASS",
+      "observed": "src/slopebench"
+    },
+    {
+      "check": "exists_tests",
+      "status": "PASS",
+      "observed": "tests"
+    },
+    {
+      "check": "exists_examples",
+      "status": "PASS",
+      "observed": "examples"
+    },
+    {
+      "check": "exists_docs",
+      "status": "PASS",
+      "observed": "docs"
+    },
+    {
+      "check": "exists_data/sample",
+      "status": "PASS",
+      "observed": "data/sample"
+    },
+    {
+      "check": "exists_data/metadata",
+      "status": "PASS",
+      "observed": "data/metadata"
+    },
+    {
+      "check": "exists_manuscript/SoftwareX_manuscript.docx",
+      "status": "PASS",
+      "observed": "manuscript/SoftwareX_manuscript.docx"
+    },
+    {
+      "check": "exists_manuscript/SoftwareX_cover_letter.docx",
+      "status": "PASS",
+      "observed": "manuscript/SoftwareX_cover_letter.docx"
+    },
+    {
+      "check": "exists_manuscript/SoftwareX_highlights.docx",
+      "status": "PASS",
+      "observed": "manuscript/SoftwareX_highlights.docx"
+    },
+    {
+      "check": "no_personal_absolute_paths",
+      "status": "PASS",
+      "observed": []
+    },
+    {
+      "check": "no_old_ijog_manuscript_or_rejection_letter",
+      "status": "PASS",
+      "observed": "filename scan"
+    },
+    {
+      "check": "pytest_passes",
+      "status": "PASS",
+      "observed": "........................................................................ [ 46%]\n........................................................................ [ 92%]\n............                                                             [100%]\n156 passed in 12.80s\n"
+    },
+    {
+      "check": "cli_help_works",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "manuscript_word_count_le_3000",
+      "status": "PASS",
+      "observed": 903
+    },
+    {
+      "check": "abstract_le_250",
+      "status": "PASS",
+      "observed": 125
+    },
+    {
+      "check": "highlights_3_to_5_and_le_85_chars",
+      "status": "PASS",
+      "observed": [
+        "Open-source Python workflow for slope-stability surrogate auditing.",
+        "Tracks solver-label provenance and benchmark recovery status.",
+        "Provides physical-consistency and conformal false-safe diagnostics.",
+        "Supports feature-complete public benchmark transfer checks.",
+        "Generates reproducible reports for research workflows."
+      ]
+    },
+    {
+      "check": "code_metadata_table_present",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "software_metadata_table_present",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "numbered_references",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "zenodo_doi_present",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "risk_scan_no_hard_fail",
+      "status": "PASS",
+      "observed": []
+    },
+    {
+      "check": "license_exists_and_mit",
+      "status": "PASS",
+      "observed": ""
+    },
+    {
+      "check": "public_github_url_present",
+      "status": "PASS",
+      "observed": "present"
+    },
+    {
+      "check": "zip_testzip_none",
+      "status": "PASS",
+      "observed": null
+    }
+  ]
+}

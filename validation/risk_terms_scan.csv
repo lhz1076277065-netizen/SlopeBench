@@ -1,0 +1,4 @@
+term,file,line,context,classification,action_taken
+final design tool,README.md,11,"- SlopeBench is not a final design tool.",allowed_negation,retained as limitation
+field validation,README.md,13,"- It does not provide field validation.",allowed_negation,retained as limitation
+commercial software validation,README.md,14,"- It does not claim proprietary commercial software validation unless such runs are explicitly supplied by the user.",allowed_negation,retained as limitation

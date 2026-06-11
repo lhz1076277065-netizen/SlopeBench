@@ -1,0 +1,7 @@
+case_id,published_fs,local_solver_fs,surrogate_fs,lower_bound_fs,feature_complete,missing_fields
+T001,2.0258,2.0284,2.0806,1.7871,True,
+T002,1.831,1.8243,1.8417,1.5482,True,
+T003,1.0,0.9988,1.0271,0.7336,True,
+T004,1.281,1.2813,1.5564,1.2629,True,
+T005,0.964,0.9665,1.6523,1.3588,True,
+T006,0.986,1.1373,1.1243,0.8308,False,tension_crack_depth_not_in_surrogate_schema

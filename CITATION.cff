@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "SlopeBench: Open-source software for reproducible slope-stability surrogate benchmarking and false-safe diagnostics"
+message: "If you use SlopeBench, please cite the SoftwareX article and the Zenodo archive."
+type: software
+authors:
+  - family-names: Lu
+    given-names: Hongzhi
+    email: lhz1076277065@gmail.com
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/lhz1076277065-netizen/SlopeBench"
+url: "https://github.com/lhz1076277065-netizen/SlopeBench"
+doi: 10.5281/zenodo.20516102
+date-released: 2026-06-11

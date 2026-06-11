@@ -1,0 +1,7 @@
+variable,delta,direction,fs_base,fs_perturbed,violation
+c,0.1,increase,1.1,1.16,False
+phi_deg,0.1,increase,1.1,1.15,False
+ru,0.1,increase,1.1,1.02,False
+q,0.1,increase,1.1,1.04,False
+kh,0.1,increase,1.1,1.01,False
+water_table_ratio,0.1,increase,1.1,1.05,False
